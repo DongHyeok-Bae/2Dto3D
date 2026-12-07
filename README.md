@@ -308,7 +308,7 @@ MIT License
 ## 📞 문의
 
 - kkt: dhbae07
-- Email: dhbae07@naver.com
+- Email: dhbae0793@gmail.com
 
 ## 🙏 감사의 말
 
